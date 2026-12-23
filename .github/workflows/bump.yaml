@@ -33,7 +33,7 @@ jobs:
           fetch-depth: 0
 
       - name: Bump
-        uses: spotdemo4/bumper@a3157a3291259da1bb6bcfd2d3fc025a1bb85701 # v0.38.0
+        uses: spotdemo4/bumper@c8e30674f9d8cab6cfab3f783329fa88f51f4a86 # v1.5.0
         with:
           github_token: ${{ steps.checkout.outputs.token }}
           debug: ${{ runner.debug }}
